@@ -59,5 +59,10 @@ Why:
 - For `BigBag b`: `b.add()` overrides `add()` and calls `super.add()` twice, adding `2` each time. Calling `b.add()` twice makes `_items` equal to `4`. Then `b.items = b.items + 1` sets `_items` to `5` (`5 >= 0` is valid). So `print(b.items)` prints `5`.
 
 Real output:
+```text
+1
+5
+```
 
 Was I right?
+Yes, my prediction was completely right.
